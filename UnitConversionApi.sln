@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36915.13 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UnitConversionApi", "UnitConversionApi\UnitConversionApi.csproj", "{4A6544E1-DE9E-46D5-934F-4252BF5602F0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4A6544E1-DE9E-46D5-934F-4252BF5602F0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4A6544E1-DE9E-46D5-934F-4252BF5602F0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4A6544E1-DE9E-46D5-934F-4252BF5602F0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4A6544E1-DE9E-46D5-934F-4252BF5602F0}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {395CA5A2-2E57-49F5-B048-504EAB6A8D26}
+	EndGlobalSection
+EndGlobal
